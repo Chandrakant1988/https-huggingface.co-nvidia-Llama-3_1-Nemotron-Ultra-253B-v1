@@ -1,17 +1,17 @@
 ---  
-library\_name: transformers  
+library_name: transformers  
 license: other  
-license\_name: nvidia-open-model-license  
-license\_link: \>-  
+license_name: nvidia-open-model-license  
+license_link: \>-  
   https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/
 
-pipeline\_tag: text-generation  
+pipeline_tag: text-generation  
 language:  
-  \- en  
+  - en  
 tags:  
-  \- nvidia  
-  \- llama-3  
-  \- pytorch  
+  - nvidia  
+  - llama-3  
+  - pytorch  
 ---
 
 \# Llama-3.1-Nemotron-Ultra-253B-v1
