@@ -1,5 +1,5 @@
 {
-  "_name_or_path": "/lustre/fs1/portfolios/llmservice/users/soumyes/llama-nemotron/results/cw_smy_253b_sft_sp_ultra_blend_v1_maxlen_24k_shuffled_lr8e-6_minlr8e-7_warmup800_GBS256_rerun-step-5700/checkpoints/HF/step1800",
+  "_name_or_path": "llama_nemotron_ultra",
   "architectures": [
     "DeciLMForCausalLM"
   ],
