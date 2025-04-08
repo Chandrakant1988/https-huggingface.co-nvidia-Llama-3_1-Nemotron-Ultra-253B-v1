@@ -98,7 +98,7 @@ Llama-3.1-Nemotron-Ultra-253B-v1 is a general purpose reasoning and chat model i
 - **Preferred Operating System(s):** Linux 
 
 ## Model Version  
-1.0 (3/18/2025)
+1.0 (4/7/2025)
 
 ## Quick Start and Usage Recommendations:
 
