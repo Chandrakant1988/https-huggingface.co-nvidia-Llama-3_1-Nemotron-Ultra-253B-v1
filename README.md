@@ -35,7 +35,7 @@ For more details on how the model was trained, please see [this blog](https://de
 This model is part of the Llama Nemotron Collection. You can find the other model(s) in this family here: 
 
 - [Llama-3.1-Nemotron-Nano-8B-v1](https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-8B-v1)  
-- [Llama-3.3-Nemotron-Nano-49B-v1](https://huggingface.co/nvidia/Llama-3\_3-Nemotron-Super-49B-v1)
+- [Llama-3.3-Nemotron-Super-49B-v1](https://huggingface.co/nvidia/Llama-3\_3-Nemotron-Super-49B-v1)
 
 ## License/Terms of Use
 
