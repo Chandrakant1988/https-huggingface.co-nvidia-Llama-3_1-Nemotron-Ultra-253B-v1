@@ -216,9 +216,9 @@ Data Labeling for Evaluation Datasets:
 
 ### GPQA
 
-| Reasoning Mode | pass@1 |  
-|--------------|------------|  
-| Reasoning Off | - |   
+| Reasoning Mode | pass@1 |
+|--------------|------------|
+| Reasoning Off | 56.6 | 
 | Reasoning On | 76.01 |
 
 User Prompt Template: 
@@ -229,9 +229,9 @@ User Prompt Template:
 
 ### AIME25
 
-| Reasoning Mode | pass@1 |  
-|--------------|------------|  
-| Reasoning Off | - |   
+| Reasoning Mode | pass@1 |
+|--------------|------------|
+| Reasoning Off | 16.7 | 
 | Reasoning On | 72.50 |
 
 User Prompt Template: 
@@ -242,9 +242,9 @@ User Prompt Template:
 
 ### BFCL V2 Live
 
-| Reasoning Mode | Score |  
-|--------------|------------|  
-| Reasoning Off | 74.10 |  
+| Reasoning Mode | Score |
+|--------------|------------|
+| Reasoning Off | 73.62 |
 | Reasoning On | 74.10 | 
 
 User Prompt Template:
@@ -267,9 +267,9 @@ Here is a list of functions in JSON format that you can invoke.
 
 ### LiveCodeBench (20240801-20250201)
 
-| Reasoning Mode | pass@1 |  
-|--------------|------------|  
-| Reasoning Off | - |   
+| Reasoning Mode | pass@1 |
+|--------------|------------|
+| Reasoning Off | 29.03 | 
 | Reasoning On | 66.31 |
 
 User Prompt Template (without starter code):
@@ -300,16 +300,16 @@ You will use the following starter code to write the solution to the problem and
 
 ### IFEval
 
-| Reasoning Mode | Strict:Instruction |  
-|--------------|------------|  
-| Reasoning Off | - |   
-| Reasoning On | 88.85 | 
+| Reasoning Mode | Strict:Instruction |
+|--------------|------------|
+| Reasoning Off | 88.85 | 
+| Reasoning On | 89.45 | 
 
 ### MATH500
 
-| Reasoning Mode | pass@1 |  
-|--------------|------------|  
-| Reasoning Off | - |   
+| Reasoning Mode | pass@1 |
+|--------------|------------|
+| Reasoning Off | 80.4 | 
 | Reasoning On | 97.00 |
 
 User Prompt Template: 
