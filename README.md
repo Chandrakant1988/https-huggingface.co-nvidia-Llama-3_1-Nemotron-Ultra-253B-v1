@@ -218,7 +218,7 @@ Data Labeling for Evaluation Datasets:
 
 | Reasoning Mode | pass@1 |
 |--------------|------------|
-| Reasoning Off | 56.6 | 
+| Reasoning Off | 56.60 | 
 | Reasoning On | 76.01 |
 
 User Prompt Template: 
@@ -231,7 +231,7 @@ User Prompt Template:
 
 | Reasoning Mode | pass@1 |
 |--------------|------------|
-| Reasoning Off | 16.7 | 
+| Reasoning Off | 16.67 | 
 | Reasoning On | 72.50 |
 
 User Prompt Template: 
@@ -309,7 +309,7 @@ You will use the following starter code to write the solution to the problem and
 
 | Reasoning Mode | pass@1 |
 |--------------|------------|
-| Reasoning Off | 80.4 | 
+| Reasoning Off | 80.40 | 
 | Reasoning On | 97.00 |
 
 User Prompt Template: 
