@@ -340,6 +340,12 @@ User Prompt Template:
 "Below is a math question. I want you to reason through the steps and then give a final answer. Your final answer should be in \boxed{}.\nQuestion: {question}"
 ```
 
+### JudgeBench
+
+| Reasoning Mode | Knowledge Score | Reasoning Score | Math Score | Coding Score | Overall Score | 
+|--------------|------------|------------|------------|------------|------------|
+| Reasoning On | 70.13 | 81.63 | 89.29 | 92.86 | 79.14 | 
+
 ## Ethical Considerations:
 
 NVIDIA believes Trustworthy AI is a shared responsibility and we have established policies and practices to enable development for a wide array of AI applications.  When downloaded or used in accordance with our terms of service, developers should work with their internal model team to ensure this model meets requirements for the relevant industry and use case and addresses unforeseen product misuse. 
