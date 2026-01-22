@@ -4,14 +4,15 @@ license: other
 license_name: nvidia-open-model-license
 license_link: >-
   https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/
-
 pipeline_tag: text-generation
 language:
-  - en
+- en
 tags:
-  - nvidia
-  - llama-3
-  - pytorch
+- nvidia
+- llama-3
+- pytorch
+base_model:
+- meta-llama/Llama-3.1-405B-Instruct
 ---
 
 # Llama-3.1-Nemotron-Ultra-253B-v1
